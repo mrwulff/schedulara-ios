@@ -404,7 +404,7 @@
 				INFOPLIST_FILE = "schedulara66-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = SCHEDULARA;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
-				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
 				LIBRARY_SEARCH_PATHS = (
 					"$(inherited)",
 					"/Users/kevinwulff/Documents/kivy-ios/dist/lib",
@@ -450,7 +450,7 @@
 				INFOPLIST_FILE = "schedulara66-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = SCHEDULARA;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
-				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
 				LIBRARY_SEARCH_PATHS = (
 					"$(inherited)",
 					"/Users/kevinwulff/Documents/kivy-ios/dist/lib",
