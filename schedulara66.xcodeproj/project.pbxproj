@@ -1,0 +1,518 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01532DAA137C099F0076F6BF /* icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 01532DA9137C099F0076F6BF /* icon.png */; };
+		03FE46E2A924806B2453D7D1 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 264F4DD5BA6C6FB3ACA4D605 /* UIKit.framework */; };
+		117B43C1854E623CD80BCC3B /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FCF5467B8D7488E9E6DCE93A /* QuartzCore.framework */; };
+		117F4C259D6568B1AF978A1E /* CoreVideo.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9F914E0C8C13E01897725AAA /* CoreVideo.framework */; };
+		1D60589B0D05DD56006BFB54 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 29B97316FDCFA39411CA2CEA /* main.m */; };
+		1E81478AAC3F455991A16343 /* CoreMedia.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D489494DB9305B10717A38C8 /* CoreMedia.framework */; };
+		20284D31807BEAD883B33E51 /* MobileCoreServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 76B84775B2ED2BF9F0C4976E /* MobileCoreServices.framework */; };
+		24B444088467C18DD22A1281 /* libssl.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0F71494D821388277FEE913F /* libssl.xcframework */; };
+		253D402EACD8A9D7CD3666BC /* Photos.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 337040298382E7EBC0CE8660 /* Photos.framework */; };
+		2CB5F34717D5233A006187AB /* bridge.m in Sources */ = {isa = PBXBuildFile; fileRef = 2CB5F34617D5233A006187AB /* bridge.m */; };
+		45A14BC8BE3220ED0DBD2985 /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A5F24DC5ACE00607D8DC947A /* CoreGraphics.framework */; };
+		474741768968C1B3CA849842 /* ImageIO.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BD4E43658D1B07E19DAEBEC3 /* ImageIO.framework */; };
+		4C5441929EFA5C5746BBE01F /* libc++.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 2AAB4D07B1D42B812675242C /* libc++.tbd */; };
+		51014F49977A5EA634245C38 /* libffi.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0C6F49C4BEBA50D3364ED0C8 /* libffi.xcframework */; };
+		59738AB51A8BB5D8001B2C0C /* lib in Resources */ = {isa = PBXBuildFile; fileRef = 59738AB41A8BB5D8001B2C0C /* lib */; };
+		59738ABB1A8E19AA001B2C0C /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 59738ABA1A8E19AA001B2C0C /* Images.xcassets */; };
+		59994E3B148E85C800863906 /* YourApp in Resources */ = {isa = PBXBuildFile; fileRef = 59994E3A148E85C800863906 /* YourApp */; };
+		59FDEA8B21E7D34E004E6ECE /* include in Resources */ = {isa = PBXBuildFile; fileRef = 59FDEA8A21E7D34E004E6ECE /* include */; };
+		5E47444EAA613C93AE81F166 /* libsqlite3.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 79774CB8A89B6DBCD47CB297 /* libsqlite3.tbd */; };
+		68FB4B3DA1D33B6D71789A8B /* AudioToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CE3143EFA01FFA9BFF32C4D7 /* AudioToolbox.framework */; };
+		71714097B588211F0479A50F /* Metal.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A0784AC0A0EBC1200D460145 /* Metal.framework */; };
+		723B4F01A6B2C29AC87503E8 /* CoreHaptics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5E4C40C794A6A68F6F1D4707 /* CoreHaptics.framework */; };
+		787846E1BCC8C26D53971393 /* GameController.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 11F64B52B4FD15C8463F1324 /* GameController.framework */; };
+		7AA742C28B71735573C738FD /* libSDL2_image.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 966540BCBBC55221219FCB01 /* libSDL2_image.xcframework */; };
+		7CB849B9913DBCB484DC5C28 /* libkivy.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = F32949ADB72C44C486CD26A4 /* libkivy.xcframework */; };
+		7CEB41A495CEE9BB84AB01C4 /* CoreMotion.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 051D4975B59755DDD160AE2D /* CoreMotion.framework */; };
+		92244CC1B95210D08421F3C4 /* libios.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3982498D90808350F5D4004E /* libios.xcframework */; };
+		9EF3440987BDF702B320514B /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 809C4E4AA0487D1C462D69DD /* AVFoundation.framework */; };
+		A1C0401A8540EBF2CBC5A5D7 /* libbz2.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 94C6459D82B1B72CBDB9A337 /* libbz2.tbd */; };
+		A1EF438CAFDEF0772BD42052 /* libcrypto.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 10DE4415B185F185EB26FAD9 /* libcrypto.xcframework */; };
+		A2A74CA1B6D7CC227B884C39 /* libSDL2_mixer.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = EDCE49768417363B569D67AF /* libSDL2_mixer.xcframework */; };
+		A7B9491FB871121223A13AD9 /* libpyobjus.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 55184180B3EBC0CD54D8C83A /* libpyobjus.xcframework */; };
+		A8324A679B92B79B434592F1 /* libpng16.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 439540048C04179DC594BB28 /* libpng16.xcframework */; };
+		AC5106F52959EE4E00655416 /* Launch Screen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = AC5106F42959EE4E00655416 /* Launch Screen.storyboard */; };
+		AF004D6087D5F160D9C359E7 /* WebKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5A4E4B76AF4B226C3554F3A5 /* WebKit.framework */; };
+		D2474220BA03EF3A41729EA4 /* Accelerate.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 80DA477FB36EA8B2DECB5B83 /* Accelerate.framework */; };
+		D9D24F8AA0027A182BEFD037 /* OpenGLES.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 38794BDABBDAE871A23BD518 /* OpenGLES.framework */; };
+		DEF98F3130449F1200507142 /* KWWebViewHelper.m in Sources */ = {isa = PBXBuildFile; fileRef = DEF98F3030449EE000507142 /* KWWebViewHelper.m */; };
+		DEF98F333044A44300507142 /* Asset.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DEF98F323044A44300507142 /* Asset.xcassets */; };
+		E64D454AB814D82F783CE628 /* libpython3.11.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = DF6941DB893A7FD383BF7B29 /* libpython3.11.xcframework */; };
+		F04D4AE888967F6A22CDF144 /* libSDL2.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = BF55406AB8BDFDAFE36FA3A8 /* libSDL2.xcframework */; };
+		F21344CD9F83642943591323 /* MessageUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E59E45F4863F546970E9E877 /* MessageUI.framework */; };
+		F4CF4367A162220107D42AE0 /* libSDL2_ttf.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C92450EB62B149D2CF794D4 /* libSDL2_ttf.xcframework */; };
+		F8F94A0785AADF1D5E4123E5 /* libz.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 91BE498F91CA3D92F7D31904 /* libz.tbd */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		01532DA9137C099F0076F6BF /* icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon.png; sourceTree = "<group>"; };
+		051D4975B59755DDD160AE2D /* CoreMotion.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = CoreMotion.framework; sourceTree = DEVELOPER_DIR; };
+		0C6F49C4BEBA50D3364ED0C8 /* libffi.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = libffi.xcframework; path = ../dist/xcframework/libffi.xcframework; sourceTree = SOURCE_ROOT; };
+		0F71494D821388277FEE913F /* libssl.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = libssl.xcframework; path = ../dist/xcframework/libssl.xcframework; sourceTree = SOURCE_ROOT; };
+		10DE4415B185F185EB26FAD9 /* libcrypto.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = libcrypto.xcframework; path = ../dist/xcframework/libcrypto.xcframework; sourceTree = SOURCE_ROOT; };
+		11F64B52B4FD15C8463F1324 /* GameController.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = GameController.framework; sourceTree = DEVELOPER_DIR; };
+		1D6058910D05DD3D006BFB54 /* schedulara66.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = schedulara66.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		264F4DD5BA6C6FB3ACA4D605 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = UIKit.framework; sourceTree = DEVELOPER_DIR; };
+		29B97316FDCFA39411CA2CEA /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		2AAB4D07B1D42B812675242C /* libc++.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; path = "libc++.tbd"; sourceTree = DEVELOPER_DIR; };
+		2CB5F34517D5233A006187AB /* bridge.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = bridge.h; sourceTree = SOURCE_ROOT; };
+		2CB5F34617D5233A006187AB /* bridge.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = bridge.m; sourceTree = SOURCE_ROOT; };
+		337040298382E7EBC0CE8660 /* Photos.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = Photos.framework; sourceTree = DEVELOPER_DIR; };
+		38794BDABBDAE871A23BD518 /* OpenGLES.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = OpenGLES.framework; sourceTree = DEVELOPER_DIR; };
+		3982498D90808350F5D4004E /* libios.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = libios.xcframework; path = ../dist/xcframework/libios.xcframework; sourceTree = SOURCE_ROOT; };
+		439540048C04179DC594BB28 /* libpng16.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = libpng16.xcframework; path = ../dist/xcframework/libpng16.xcframework; sourceTree = SOURCE_ROOT; };
+		55184180B3EBC0CD54D8C83A /* libpyobjus.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = libpyobjus.xcframework; path = ../dist/xcframework/libpyobjus.xcframework; sourceTree = SOURCE_ROOT; };
+		59738AB41A8BB5D8001B2C0C /* lib */ = {isa = PBXFileReference; lastKnownFileType = folder; name = lib; path = "/Users/kevinwulff/Documents/kivy-ios/dist/root/python3/lib"; sourceTree = "<group>"; };
+		59738ABA1A8E19AA001B2C0C /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = schedulara66/Images.xcassets; sourceTree = "<group>"; };
+		59994E3A148E85C800863906 /* YourApp */ = {isa = PBXFileReference; lastKnownFileType = folder; path = YourApp; sourceTree = "<group>"; };
+		59FDEA8A21E7D34E004E6ECE /* include */ = {isa = PBXFileReference; lastKnownFileType = folder; name = include; path = "/Users/kevinwulff/Documents/kivy-ios/dist/root/python3/include"; sourceTree = "<group>"; };
+		5A4E4B76AF4B226C3554F3A5 /* WebKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = WebKit.framework; sourceTree = DEVELOPER_DIR; };
+		5E4C40C794A6A68F6F1D4707 /* CoreHaptics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = CoreHaptics.framework; sourceTree = DEVELOPER_DIR; };
+		76B84775B2ED2BF9F0C4976E /* MobileCoreServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = MobileCoreServices.framework; sourceTree = DEVELOPER_DIR; };
+		79774CB8A89B6DBCD47CB297 /* libsqlite3.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; path = libsqlite3.tbd; sourceTree = DEVELOPER_DIR; };
+		7C92450EB62B149D2CF794D4 /* libSDL2_ttf.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = libSDL2_ttf.xcframework; path = ../dist/xcframework/libSDL2_ttf.xcframework; sourceTree = SOURCE_ROOT; };
+		809C4E4AA0487D1C462D69DD /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = AVFoundation.framework; sourceTree = DEVELOPER_DIR; };
+		80DA477FB36EA8B2DECB5B83 /* Accelerate.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = Accelerate.framework; sourceTree = DEVELOPER_DIR; };
+		8D1107310486CEB800E47090 /* schedulara66-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "schedulara66-Info.plist"; plistStructureDefinitionIdentifier = "com.apple.xcode.plist.structure-definition.iphone.info-plist"; sourceTree = "<group>"; };
+		91BE498F91CA3D92F7D31904 /* libz.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; path = libz.tbd; sourceTree = DEVELOPER_DIR; };
+		94C6459D82B1B72CBDB9A337 /* libbz2.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; path = libbz2.tbd; sourceTree = DEVELOPER_DIR; };
+		966540BCBBC55221219FCB01 /* libSDL2_image.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = libSDL2_image.xcframework; path = ../dist/xcframework/libSDL2_image.xcframework; sourceTree = SOURCE_ROOT; };
+		9F914E0C8C13E01897725AAA /* CoreVideo.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = CoreVideo.framework; sourceTree = DEVELOPER_DIR; };
+		A0784AC0A0EBC1200D460145 /* Metal.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = Metal.framework; sourceTree = DEVELOPER_DIR; };
+		A5F24DC5ACE00607D8DC947A /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = CoreGraphics.framework; sourceTree = DEVELOPER_DIR; };
+		AC5106F42959EE4E00655416 /* Launch Screen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = "Launch Screen.storyboard"; path = "Storyboards/Launch Screen.storyboard"; sourceTree = "<group>"; };
+		BD4E43658D1B07E19DAEBEC3 /* ImageIO.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = ImageIO.framework; sourceTree = DEVELOPER_DIR; };
+		BF55406AB8BDFDAFE36FA3A8 /* libSDL2.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = libSDL2.xcframework; path = ../dist/xcframework/libSDL2.xcframework; sourceTree = SOURCE_ROOT; };
+		CE3143EFA01FFA9BFF32C4D7 /* AudioToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = AudioToolbox.framework; sourceTree = DEVELOPER_DIR; };
+		D489494DB9305B10717A38C8 /* CoreMedia.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = CoreMedia.framework; sourceTree = DEVELOPER_DIR; };
+		DEF98F2F30449ED400507142 /* KWWebViewHelper 2.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "KWWebViewHelper 2.h"; sourceTree = "<group>"; };
+		DEF98F3030449EE000507142 /* KWWebViewHelper.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = KWWebViewHelper.m; sourceTree = "<group>"; };
+		DEF98F323044A44300507142 /* Asset.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Asset.xcassets; sourceTree = "<group>"; };
+		DF6941DB893A7FD383BF7B29 /* libpython3.11.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = libpython3.11.xcframework; path = ../dist/xcframework/libpython3.11.xcframework; sourceTree = SOURCE_ROOT; };
+		E59E45F4863F546970E9E877 /* MessageUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = MessageUI.framework; sourceTree = DEVELOPER_DIR; };
+		EDCE49768417363B569D67AF /* libSDL2_mixer.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = libSDL2_mixer.xcframework; path = ../dist/xcframework/libSDL2_mixer.xcframework; sourceTree = SOURCE_ROOT; };
+		F32949ADB72C44C486CD26A4 /* libkivy.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = libkivy.xcframework; path = ../dist/xcframework/libkivy.xcframework; sourceTree = SOURCE_ROOT; };
+		FCF5467B8D7488E9E6DCE93A /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = QuartzCore.framework; sourceTree = DEVELOPER_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1D60588F0D05DD3D006BFB54 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				117F4C259D6568B1AF978A1E /* CoreVideo.framework in Frameworks */,
+				474741768968C1B3CA849842 /* ImageIO.framework in Frameworks */,
+				03FE46E2A924806B2453D7D1 /* UIKit.framework in Frameworks */,
+				F21344CD9F83642943591323 /* MessageUI.framework in Frameworks */,
+				253D402EACD8A9D7CD3666BC /* Photos.framework in Frameworks */,
+				1E81478AAC3F455991A16343 /* CoreMedia.framework in Frameworks */,
+				7CEB41A495CEE9BB84AB01C4 /* CoreMotion.framework in Frameworks */,
+				68FB4B3DA1D33B6D71789A8B /* AudioToolbox.framework in Frameworks */,
+				AF004D6087D5F160D9C359E7 /* WebKit.framework in Frameworks */,
+				117B43C1854E623CD80BCC3B /* QuartzCore.framework in Frameworks */,
+				45A14BC8BE3220ED0DBD2985 /* CoreGraphics.framework in Frameworks */,
+				71714097B588211F0479A50F /* Metal.framework in Frameworks */,
+				9EF3440987BDF702B320514B /* AVFoundation.framework in Frameworks */,
+				D9D24F8AA0027A182BEFD037 /* OpenGLES.framework in Frameworks */,
+				787846E1BCC8C26D53971393 /* GameController.framework in Frameworks */,
+				723B4F01A6B2C29AC87503E8 /* CoreHaptics.framework in Frameworks */,
+				20284D31807BEAD883B33E51 /* MobileCoreServices.framework in Frameworks */,
+				D2474220BA03EF3A41729EA4 /* Accelerate.framework in Frameworks */,
+				5E47444EAA613C93AE81F166 /* libsqlite3.tbd in Frameworks */,
+				A1C0401A8540EBF2CBC5A5D7 /* libbz2.tbd in Frameworks */,
+				4C5441929EFA5C5746BBE01F /* libc++.tbd in Frameworks */,
+				F8F94A0785AADF1D5E4123E5 /* libz.tbd in Frameworks */,
+				E64D454AB814D82F783CE628 /* libpython3.11.xcframework in Frameworks */,
+				A8324A679B92B79B434592F1 /* libpng16.xcframework in Frameworks */,
+				F04D4AE888967F6A22CDF144 /* libSDL2.xcframework in Frameworks */,
+				F4CF4367A162220107D42AE0 /* libSDL2_ttf.xcframework in Frameworks */,
+				7CB849B9913DBCB484DC5C28 /* libkivy.xcframework in Frameworks */,
+				92244CC1B95210D08421F3C4 /* libios.xcframework in Frameworks */,
+				A1EF438CAFDEF0772BD42052 /* libcrypto.xcframework in Frameworks */,
+				A2A74CA1B6D7CC227B884C39 /* libSDL2_mixer.xcframework in Frameworks */,
+				7AA742C28B71735573C738FD /* libSDL2_image.xcframework in Frameworks */,
+				A7B9491FB871121223A13AD9 /* libpyobjus.xcframework in Frameworks */,
+				51014F49977A5EA634245C38 /* libffi.xcframework in Frameworks */,
+				24B444088467C18DD22A1281 /* libssl.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		080E96DDFE201D6D7F000001 /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				2CB5F34517D5233A006187AB /* bridge.h */,
+				2CB5F34617D5233A006187AB /* bridge.m */,
+			);
+			path = Classes;
+			sourceTree = "<group>";
+		};
+		19C28FACFE9D520D11CA2CBB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1D6058910D05DD3D006BFB54 /* schedulara66.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		29B97314FDCFA39411CA2CEA /* CustomTemplate */ = {
+			isa = PBXGroup;
+			children = (
+				DEF98F3030449EE000507142 /* KWWebViewHelper.m */,
+				DEF98F2F30449ED400507142 /* KWWebViewHelper 2.h */,
+				AC5106F32959EE3800655416 /* Storyboards */,
+				080E96DDFE201D6D7F000001 /* Classes */,
+				29B97315FDCFA39411CA2CEA /* Sources */,
+				29B97317FDCFA39411CA2CEA /* Resources */,
+				29B97323FDCFA39411CA2CEA /* Frameworks */,
+				19C28FACFE9D520D11CA2CBB /* Products */,
+			);
+			name = CustomTemplate;
+			sourceTree = "<group>";
+		};
+		29B97315FDCFA39411CA2CEA /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				29B97316FDCFA39411CA2CEA /* main.m */,
+				59994E3A148E85C800863906 /* YourApp */,
+			);
+			name = Sources;
+			sourceTree = "<group>";
+		};
+		29B97317FDCFA39411CA2CEA /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				59738ABA1A8E19AA001B2C0C /* Images.xcassets */,
+				59738AB41A8BB5D8001B2C0C /* lib */,
+				59FDEA8A21E7D34E004E6ECE /* include */,
+				01532DA9137C099F0076F6BF /* icon.png */,
+				8D1107310486CEB800E47090 /* schedulara66-Info.plist */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		29B97323FDCFA39411CA2CEA /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				9F914E0C8C13E01897725AAA /* CoreVideo.framework */,
+				BD4E43658D1B07E19DAEBEC3 /* ImageIO.framework */,
+				264F4DD5BA6C6FB3ACA4D605 /* UIKit.framework */,
+				E59E45F4863F546970E9E877 /* MessageUI.framework */,
+				337040298382E7EBC0CE8660 /* Photos.framework */,
+				D489494DB9305B10717A38C8 /* CoreMedia.framework */,
+				051D4975B59755DDD160AE2D /* CoreMotion.framework */,
+				CE3143EFA01FFA9BFF32C4D7 /* AudioToolbox.framework */,
+				5A4E4B76AF4B226C3554F3A5 /* WebKit.framework */,
+				FCF5467B8D7488E9E6DCE93A /* QuartzCore.framework */,
+				A5F24DC5ACE00607D8DC947A /* CoreGraphics.framework */,
+				A0784AC0A0EBC1200D460145 /* Metal.framework */,
+				809C4E4AA0487D1C462D69DD /* AVFoundation.framework */,
+				38794BDABBDAE871A23BD518 /* OpenGLES.framework */,
+				11F64B52B4FD15C8463F1324 /* GameController.framework */,
+				5E4C40C794A6A68F6F1D4707 /* CoreHaptics.framework */,
+				76B84775B2ED2BF9F0C4976E /* MobileCoreServices.framework */,
+				80DA477FB36EA8B2DECB5B83 /* Accelerate.framework */,
+				79774CB8A89B6DBCD47CB297 /* libsqlite3.tbd */,
+				94C6459D82B1B72CBDB9A337 /* libbz2.tbd */,
+				2AAB4D07B1D42B812675242C /* libc++.tbd */,
+				91BE498F91CA3D92F7D31904 /* libz.tbd */,
+				DF6941DB893A7FD383BF7B29 /* libpython3.11.xcframework */,
+				439540048C04179DC594BB28 /* libpng16.xcframework */,
+				BF55406AB8BDFDAFE36FA3A8 /* libSDL2.xcframework */,
+				7C92450EB62B149D2CF794D4 /* libSDL2_ttf.xcframework */,
+				F32949ADB72C44C486CD26A4 /* libkivy.xcframework */,
+				3982498D90808350F5D4004E /* libios.xcframework */,
+				10DE4415B185F185EB26FAD9 /* libcrypto.xcframework */,
+				EDCE49768417363B569D67AF /* libSDL2_mixer.xcframework */,
+				966540BCBBC55221219FCB01 /* libSDL2_image.xcframework */,
+				55184180B3EBC0CD54D8C83A /* libpyobjus.xcframework */,
+				0C6F49C4BEBA50D3364ED0C8 /* libffi.xcframework */,
+				0F71494D821388277FEE913F /* libssl.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		AC5106F32959EE3800655416 /* Storyboards */ = {
+			isa = PBXGroup;
+			children = (
+				AC5106F42959EE4E00655416 /* Launch Screen.storyboard */,
+				DEF98F323044A44300507142 /* Asset.xcassets */,
+			);
+			name = Storyboards;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1D6058900D05DD3D006BFB54 /* schedulara66 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1D6058960D05DD3E006BFB54 /* Build configuration list for PBXNativeTarget "schedulara66" */;
+			buildPhases = (
+				113D17E2153E3DB5001310A5 /* ShellScript */,
+				113D17E2153E3DB5001310A6 /* ShellScript */,
+				113D17E2153E3DB5001310A7 /* ShellScript */,
+				1D60588D0D05DD3D006BFB54 /* Resources */,
+				1D60588E0D05DD3D006BFB54 /* Sources */,
+				1D60588F0D05DD3D006BFB54 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = schedulara66;
+			productName = schedulara66;
+			productReference = 1D6058910D05DD3D006BFB54 /* schedulara66.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		29B97313FDCFA39411CA2CEA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 0610;
+			};
+			buildConfigurationList = C01FCF4E08A954540054247B /* Build configuration list for PBXProject "schedulara66" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 1;
+			knownRegions = (
+				English,
+				Japanese,
+				French,
+				German,
+			);
+			mainGroup = 29B97314FDCFA39411CA2CEA /* CustomTemplate */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1D6058900D05DD3D006BFB54 /* schedulara66 */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1D60588D0D05DD3D006BFB54 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DEF98F333044A44300507142 /* Asset.xcassets in Resources */,
+				59738AB51A8BB5D8001B2C0C /* lib in Resources */,
+				AC5106F52959EE4E00655416 /* Launch Screen.storyboard in Resources */,
+				59FDEA8B21E7D34E004E6ECE /* include in Resources */,
+				59738ABB1A8E19AA001B2C0C /* Images.xcassets in Resources */,
+				01532DAA137C099F0076F6BF /* icon.png in Resources */,
+				59994E3B148E85C800863906 /* YourApp in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		113D17E2153E3DB5001310A5 /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 12;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/bash;
+			shellScript = "rsync -av --delete \\\n  --exclude build \\\n  --exclude dist \\\n  --exclude .git \\\n  --exclude .cache \\\n  --exclude __pycache__ \\\n  --exclude .venv \\\n  --exclude .venv311 \\\n  --exclude .vscode \\\n  --exclude=\"*.so\" \\\n  --exclude=\"*.dylib\" \\\n  --exclude \"kivytest311\" \\\n  \"/Users/kevinwulff/Documents/test22/\" \\\n  \"/Users/kevinwulff/Documents/kivy-ios/schedulara66-ios/YourApp\"\n";
+		};
+		113D17E2153E3DB5001310A6 /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 12;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/bash;
+			shellScript = "/Users/kevinwulff/Documents/kivy-ios/dist/hostpython3/bin/python -m compileall -f -b \"$PROJECT_DIR\"/YourApp";
+		};
+		113D17E2153E3DB5001310A7 /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 12;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/bash;
+			shellScript = "find \"$PROJECT_DIR\"/YourApp/ -regex '.*\\.py' -delete";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1D60588E0D05DD3D006BFB54 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DEF98F3130449F1200507142 /* KWWebViewHelper.m in Sources */,
+				1D60589B0D05DD56006BFB54 /* main.m in Sources */,
+				2CB5F34717D5233A006187AB /* bridge.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1D6058940D05DD3E006BFB54 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 4;
+				DEVELOPMENT_TEAM = 3GW8NRCQBV;
+				EXCLUDED_ARCHS = "";
+				FRAMEWORK_SEARCH_PATHS = (
+					"/Users/kevinwulff/Documents/kivy-ios/dist/frameworks",
+					"$(SRCROOT)/../dist/xcframework",
+					"$(inherited)",
+				);
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "";
+				GCC_PREPROCESSOR_DEFINITIONS = "DEBUG=1";
+				GCC_VERSION = com.apple.compilers.llvm.clang.1_0;
+				HEADER_SEARCH_PATHS = (
+					"/Users/kevinwulff/Documents/kivy-ios/dist/root/python3/include/python3.11/**",
+					"/Users/kevinwulff/Documents/kivy-ios/dist/include/common/sdl2",
+				);
+				INFOPLIST_FILE = "schedulara66-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = SCHEDULARA;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"/Users/kevinwulff/Documents/kivy-ios/dist/lib",
+				);
+				MARKETING_VERSION = 2026.10;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_LDFLAGS = "-all_load";
+				PRODUCT_BUNDLE_IDENTIFIER = org.kivy.schedulara66.test2;
+				PRODUCT_NAME = schedulara66;
+				PROVISIONING_PROFILE = "";
+				"PROVISIONING_PROFILE[sdk=iphoneos*]" = "";
+				SDKROOT = iphoneos;
+				STRIP_INSTALLED_PRODUCT = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				USER_HEADER_SEARCH_PATHS = "";
+			};
+			name = Debug;
+		};
+		1D6058950D05DD3E006BFB54 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CODE_SIGN_RESOURCE_RULES_PATH = "$(SDKROOT)/ResourceRules.plist";
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 4;
+				DEVELOPMENT_TEAM = 3GW8NRCQBV;
+				EXCLUDED_ARCHS = "";
+				FRAMEWORK_SEARCH_PATHS = (
+					"/Users/kevinwulff/Documents/kivy-ios/dist/frameworks",
+					"$(SRCROOT)/../dist/xcframework",
+					"$(inherited)",
+				);
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "";
+				GCC_VERSION = com.apple.compilers.llvm.clang.1_0;
+				HEADER_SEARCH_PATHS = (
+					"/Users/kevinwulff/Documents/kivy-ios/dist/root/python3/include/python3.11/**",
+					"/Users/kevinwulff/Documents/kivy-ios/dist/include/common/sdl2",
+				);
+				INFOPLIST_FILE = "schedulara66-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = SCHEDULARA;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"/Users/kevinwulff/Documents/kivy-ios/dist/lib",
+				);
+				MARKETING_VERSION = 2026.10;
+				OTHER_LDFLAGS = "-all_load";
+				PRODUCT_BUNDLE_IDENTIFIER = org.kivy.schedulara66.test2;
+				PRODUCT_NAME = schedulara66;
+				PROVISIONING_PROFILE = "";
+				"PROVISIONING_PROFILE[sdk=iphoneos*]" = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = NO;
+				STRIP_INSTALLED_PRODUCT = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				USER_HEADER_SEARCH_PATHS = "";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C01FCF4F08A954540054247B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				DEAD_CODE_STRIPPING = NO;
+				ENABLE_BITCODE = NO;
+				USER_HEADER_SEARCH_PATHS = "/Users/kevinwulff/Documents/kivy-ios/dist/root/include/";
+			};
+			name = Debug;
+		};
+		C01FCF5008A954540054247B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				DEAD_CODE_STRIPPING = NO;
+				ENABLE_BITCODE = NO;
+				OTHER_CFLAGS = "-DNS_BLOCK_ASSERTIONS=1";
+				USER_HEADER_SEARCH_PATHS = "/Users/kevinwulff/Documents/kivy-ios/dist/root/include/";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1D6058960D05DD3E006BFB54 /* Build configuration list for PBXNativeTarget "schedulara66" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1D6058940D05DD3E006BFB54 /* Debug */,
+				1D6058950D05DD3E006BFB54 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C01FCF4E08A954540054247B /* Build configuration list for PBXProject "schedulara66" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C01FCF4F08A954540054247B /* Debug */,
+				C01FCF5008A954540054247B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 29B97313FDCFA39411CA2CEA /* Project object */;
+}
